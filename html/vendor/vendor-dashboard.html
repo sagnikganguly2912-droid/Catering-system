@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vendor Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Add Products</h2>
+    <input type="text" id="productName" placeholder="Product Name">
+    <input type="number" id="price" placeholder="Price">
+    <textarea id="description" placeholder="Description"></textarea>
+    <button onclick="addProduct()">Add Product</button>
+    
+    <h3>Your Products</h3>
+    <ul id="productList"></ul>
+    
+    <button onclick="logoutVendor()">Logout</button>
+    <button onclick="window.location.href='profile.html'">My Profile</button>
+    <script type="module" src="js/vendor.js"></script>
+</body>
+</html>
